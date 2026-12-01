@@ -1,0 +1,7 @@
+/build/
+/reports/
+/unity/
+/Makefile.avant_docker
+*.gcda
+*.gcno
+*.gcov
